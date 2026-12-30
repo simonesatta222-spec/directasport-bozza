@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Archivio, DirectaSport</title>
+<meta name="description" content="Tutte le partite trasmesse da DirectaSport dal 2014.">
+<meta name="theme-color" content="#07122c">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body data-pagina="archivio">
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata"></header>
+<main id="contenuto">
+<div class="largo interna"><h1>Archivio</h1>
+<form class="filtri" role="search"><label class="testo-cerca">Squadra, paese o campionato<input id="q" type="search" autocomplete="off"></label><label>Sport<select id="sport"><option value="">Tutti</option></select></label><label>Anno<select id="anno"><option value="">Tutti</option></select></label><label class="spunta"><input id="solo" type="checkbox">Solo highlights</label></form>
+<p class="esito" aria-live="polite">Carico l’archivio</p><ul class="trovati"></ul><p style="margin-top:2.6rem"><button class="bottone" id="ancora" type="button" hidden>Mostra altri video</button></p></div>
+</main>
+<footer class="piede"></footer>
+<noscript><p style="padding:2rem">Per vedere le partite serve JavaScript. Le trovi anche su <a href="https://www.youtube.com/@DirectasportItTV">YouTube</a>.</p></noscript>
+<script src="dati/dati.js"></script><script src="sito.js"></script>
+</body>
+</html>
