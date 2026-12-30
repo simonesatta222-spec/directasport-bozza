@@ -150,7 +150,6 @@ a,button,.bottone,.testata,.sport,.tutte li a,.scena .nomi{-webkit-user-select:n
 .tutte li{display:inline-block;margin-right:.4em}
 .tutte li a{display:block;text-decoration:none;color:rgb(255 255 255/.74);transition:color .25s}
 .tutte li a:hover,.tutte li a:active{color:#fff}
-.tutte sup{font-size:max(.3em,.95rem);font-stretch:100%;font-weight:650;margin-left:.25em;line-height:0;vertical-align:super;color:#fff}
 .capo{padding:clamp(8rem,24vh,15rem) var(--lato) clamp(2rem,5vh,3.4rem)}
 .capo h1{overflow-wrap:anywhere}
 .elenco{background:#fff;padding:clamp(2rem,5vh,3.5rem) var(--lato) clamp(3.5rem,8vh,6rem)}
