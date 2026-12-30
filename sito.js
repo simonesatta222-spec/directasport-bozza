@@ -38,7 +38,7 @@
   document.addEventListener('load', q => q.target.tagName === 'IMG' && q.target.src.startsWith(Y) && (q.target.naturalWidth <= 120 ? passa(q.target) : q.target.parentElement.classList.toggle('cartello', !!q.target.closest('.quadri') && /default\.jpg/.test(q.target.src))), true);
 
   // ---- video: niente si carica da YouTube finché non si tocca
-  const lettore = (box, id, titolo) => box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="${e(titolo)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  const lettore = (box, id, titolo) => { const i = $('img', box); if (i) box.style.background = `center/cover url("${i.src}")`; box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="${e(titolo)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; };
   const finestra = () => {
     let d = $('#guarda'); if (d) return d;
     document.body.insertAdjacentHTML('beforeend', '<dialog id="guarda" aria-label="Video"><form method="dialog"><button class="bottone chiaro">Chiudi</button></form><div class="schermo"></div></dialog>');

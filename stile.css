@@ -233,6 +233,8 @@ li:first-child>.voce-notizia{border-top:0;padding-top:0}
   .filtri{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filtri .testo-cerca{grid-column:1/-1}
   .numeri{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .partita{padding-top:66px}.partita .schermo{border-radius:0;margin-inline:calc(-1*var(--margine));width:auto;min-width:0}
+  .partita .schermo:has(.copri){aspect-ratio:auto;background:none}.partita .copri{position:static;display:block;height:auto;padding:0;background:none}
+  .partita .copri img{display:block;height:auto;aspect-ratio:16/9}.partita .copri .bottone{position:static;margin:1rem var(--margine) 0;display:flex;justify-content:center}
   .societa{grid-template-columns:minmax(0,1fr)}.societa .cosa{padding-inline:var(--margine)}.societa .sfondo{order:-1;min-height:56vw}
   #trovati{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
