@@ -6,7 +6,8 @@
   const S = $$('.sport button'), F = $$('.apri .foto'); let qua = 0, giro;
   const metti = i => { if (i === qua) return; F.forEach((f, k) => { f.classList.toggle('prima', k === qua); f.classList.toggle('su', k === i); }); S.forEach((b, k) => b.setAttribute('aria-pressed', k === i)); qua = i; };
   const parti = () => { clearInterval(giro); if (!calmo) giro = setInterval(() => { if (!document.hidden && scrollY < innerHeight * .6) metti((qua + 1) % S.length); }, 5000); };
-  S.forEach((b, i) => b.onclick = () => { metti(i); clearInterval(giro); }); parti();
+  const suoi = $('#suoi'); // toccato uno sport, compare il bottone per i suoi video
+  S.forEach((b, i) => b.onclick = () => { metti(i); clearInterval(giro); suoi.hidden = false; suoi.textContent = 'Video di ' + b.textContent.toLowerCase(); suoi.href = 'discipline.html?d=' + b.textContent.toLowerCase(); }); parti();
 
   // scorrimento: si entra nella parola, e i nomi delle società passano
   const H = $('.testata'), T = $('.taglio'), M = $('.maschera'), B = $('.maschera b'), I = $('.dentro'), N = $$('.nomi ul'); let chiesto;
